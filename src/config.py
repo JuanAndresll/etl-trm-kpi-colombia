@@ -1,7 +1,5 @@
 """
 Configuración central del pipeline.
-Todo lo sensible (credenciales de BD, token de Socrata) se lee de variables
-de entorno, nunca se hardcodea.
 """
 import os
 from dataclasses import dataclass
