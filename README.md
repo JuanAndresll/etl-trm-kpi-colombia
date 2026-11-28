@@ -65,8 +65,4 @@ local en `src/config.py`):
 pytest -q
 ```
 
-## Próximos pasos
 
-- Dashboard en Streamlit sobre `v_trm_ultimos_90d`.
-- Notificación (email/Slack) cuando `alerta_variacion = TRUE`.
-- Agregar otros indicadores de Superfinanciera al mismo modelo dimensional.
