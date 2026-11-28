@@ -1,7 +1,6 @@
 """
 Extracción de la TRM histórica desde datos.gov.co usando la API SODA
-(Socrata Open Data API). Es un endpoint público, no requiere scraping:
-https://www.datos.gov.co/resource/ceyp-9c7c.json
+(Socrata Open Data API).
 
 Pagina con $limit/$offset porque el dataset completo supera el límite
 por defecto de la API.
