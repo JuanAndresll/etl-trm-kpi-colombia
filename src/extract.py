@@ -1,9 +1,6 @@
 """
 Extracción de la TRM histórica desde datos.gov.co usando la API SODA
 (Socrata Open Data API).
-
-Pagina con $limit/$offset porque el dataset completo supera el límite
-por defecto de la API.
 """
 from __future__ import annotations
 
